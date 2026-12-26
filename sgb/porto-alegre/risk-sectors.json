@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "source": "SGB — Serviço Geológico do Brasil (geoportal.sgb.gov.br)",
-  "query": "https://geoportal.sgb.gov.br/server/rest/services/gestaoterritorial/risco/FeatureServer/0/query?where=cd_geocmu%3D%274314902%27&outFields=grau_risco%2Clocal%2Ctipolo_g1%2Ctipolo_e1%2Cnum_pess%2Cnum_domi%2Cnum_edif%2Cdata_setor%2Cmunic%2Cuf&returnGeometry=true&outSR=4326&f=json",
-  "fetchedAt": "2026-11-16T19:27:50Z",
+  "query": "https://geoportal.sgb.gov.br/server/rest/services/gestaoterritorial/risco/FeatureServer/0/query?where=municipio%3D%27PORTO+ALEGRE+%28RS%29%27+AND+uf%3D%27RS%27&outFields=grau_risco%2Clocal%2Ctipolo_g1%2Ctipolo_e1%2Cnum_pess%2Cnum_domi%2Cnum_edif%2Cdata_setor%2Cmunicipio%2Cuf&returnGeometry=true&outSR=4326&f=json",
+  "fetchedAt": "2026-12-26T00:21:05Z",
   "featureCount": 145,
-  "sha256": "e27c0e63991a592312dbd2cef86184b6a4086c62ec0624bc81745ce50f19521c",
+  "sha256": "5814960085c9765e018dc467f97ae6caf5e0c12ac6e1b5986147e183762b9c3a",
   "arcgis": {
     "objectIdFieldName": "objectid",
     "globalIdFieldName": "",
@@ -16,58 +16,58 @@
     "fields": [
       {
         "name": "grau_risco",
-        "alias": "Grau de Risco",
+        "alias": "grau_risco",
         "type": "esriFieldTypeString",
         "length": 254
       },
       {
         "name": "local",
-        "alias": "Local",
+        "alias": "local",
         "type": "esriFieldTypeString",
         "length": 254
       },
       {
         "name": "tipolo_g1",
-        "alias": "Tipologia Geral 1",
+        "alias": "tipolo_g1",
         "type": "esriFieldTypeString",
         "length": 254
       },
       {
         "name": "tipolo_e1",
-        "alias": "Tipologia Específica 1",
+        "alias": "tipolo_e1",
         "type": "esriFieldTypeString",
         "length": 254
       },
       {
         "name": "num_pess",
-        "alias": "Número de Pessoas",
+        "alias": "num_pess",
         "type": "esriFieldTypeDouble"
       },
       {
         "name": "num_domi",
-        "alias": "Número de Domicílios (IBGE)",
+        "alias": "num_domi",
         "type": "esriFieldTypeDouble"
       },
       {
         "name": "num_edif",
-        "alias": "Número de Edificações",
+        "alias": "num_edif",
         "type": "esriFieldTypeDouble"
       },
       {
         "name": "data_setor",
-        "alias": "Data da Setorização",
+        "alias": "data_setor",
         "type": "esriFieldTypeDate",
         "length": 8
       },
       {
         "name": "munic",
-        "alias": "Município",
+        "alias": "munic",
         "type": "esriFieldTypeString",
         "length": 254
       },
       {
         "name": "uf",
-        "alias": "UF",
+        "alias": "uf",
         "type": "esriFieldTypeString",
         "length": 2
       }
@@ -79,12 +79,12 @@
           "local": "Rua dos Canudos e Beco 13, Bairro Cascata",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 112.0,
-          "num_domi": 16.0,
-          "num_edif": 28.0,
+          "num_pess": 112,
+          "num_domi": 16,
+          "num_edif": 28,
           "data_setor": 1664841600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -187,12 +187,12 @@
           "local": "Rua dos Canudos, Beco 12, Beco 13 e Beco 14, Bairro Cascata",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 208.0,
-          "num_domi": 38.0,
-          "num_edif": 52.0,
+          "num_pess": 208,
+          "num_domi": 38,
+          "num_edif": 52,
           "data_setor": 1664841600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -300,15 +300,295 @@
       {
         "attributes": {
           "grau_risco": "Muito alto",
+          "local": "Rua Dona Mosa, Bairro Cascata",
+          "tipolo_g1": "Enxurrada",
+          "tipolo_e1": null,
+          "num_pess": 220,
+          "num_domi": 41,
+          "num_edif": 55,
+          "data_setor": 1664841600000,
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
+        },
+        "geometry": {
+          "rings": [
+            [
+              [
+                -51.179936633999944,
+                -30.09036633818093
+              ],
+              [
+                -51.18012334899998,
+                -30.09025430918096
+              ],
+              [
+                -51.18028739099998,
+                -30.090198294180894
+              ],
+              [
+                -51.18044343099996,
+                -30.090198294180908
+              ],
+              [
+                -51.18061414199997,
+                -30.090143614180906
+              ],
+              [
+                -51.18075951199996,
+                -30.090119608180913
+              ],
+              [
+                -51.180802245999985,
+                -30.090123025180944
+              ],
+              [
+                -51.18100898399996,
+                -30.090023140180932
+              ],
+              [
+                -51.18121107699994,
+                -30.089890735180955
+              ],
+              [
+                -51.18141316899994,
+                -30.089832662180964
+              ],
+              [
+                -51.18141084599995,
+                -30.08980014218091
+              ],
+              [
+                -51.181554865999935,
+                -30.089725809180926
+              ],
+              [
+                -51.18158738599993,
+                -30.08978155918093
+              ],
+              [
+                -51.18165242799995,
+                -30.089725809180926
+              ],
+              [
+                -51.181640812999945,
+                -30.089674705180958
+              ],
+              [
+                -51.181712822999934,
+                -30.08962592418094
+              ],
+              [
+                -51.181815030999985,
+                -30.089556237180926
+              ],
+              [
+                -51.181975310999974,
+                -30.08949584218094
+              ],
+              [
+                -51.181954404999935,
+                -30.089423832180938
+              ],
+              [
+                -51.18208448699994,
+                -30.089391311180968
+              ],
+              [
+                -51.18217043499993,
+                -30.089351822180944
+              ],
+              [
+                -51.18208913299997,
+                -30.08921244818094
+              ],
+              [
+                -51.18212397699995,
+                -30.089175281180918
+              ],
+              [
+                -51.18206822699995,
+                -30.089093980180948
+              ],
+              [
+                -51.181911430999946,
+                -30.089195607180944
+              ],
+              [
+                -51.18175579699994,
+                -30.089200253180927
+              ],
+              [
+                -51.181449173999965,
+                -30.089400022180918
+              ],
+              [
+                -51.18097762499997,
+                -30.089774009180896
+              ],
+              [
+                -51.18091555299998,
+                -30.089643485180925
+              ],
+              [
+                -51.180758178999945,
+                -30.089683496180935
+              ],
+              [
+                -51.18071016599998,
+                -30.089720838180916
+              ],
+              [
+                -51.18039808599997,
+                -30.089836868180935
+              ],
+              [
+                -51.180234043999974,
+                -30.08988221318092
+              ],
+              [
+                -51.179912627999954,
+                -30.090120941180913
+              ],
+              [
+                -51.17985661399995,
+                -30.090082265180946
+              ],
+              [
+                -51.179807267999934,
+                -30.09011827418092
+              ],
+              [
+                -51.179861948999985,
+                -30.090168954180935
+              ],
+              [
+                -51.179801932999965,
+                -30.09023163618091
+              ],
+              [
+                -51.179936633999944,
+                -30.09036633818093
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "attributes": {
+          "grau_risco": "Alto",
+          "local": "Rua Rogério, Beco 6 e Beco 5, Bairro Cascata",
+          "tipolo_g1": "Enxurrada",
+          "tipolo_e1": null,
+          "num_pess": 184,
+          "num_domi": 32,
+          "num_edif": 47,
+          "data_setor": 1664841600000,
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
+        },
+        "geometry": {
+          "rings": [
+            [
+              [
+                -51.17484554899995,
+                -30.094778582180837
+              ],
+              [
+                -51.174765527999966,
+                -30.094559859180848
+              ],
+              [
+                -51.174868665999945,
+                -30.094399818180836
+              ],
+              [
+                -51.17497358199996,
+                -30.094234442180856
+              ],
+              [
+                -51.17492379099997,
+                -30.09394636818089
+              ],
+              [
+                -51.174434776999924,
+                -30.09390369118089
+              ],
+              [
+                -51.174402767999936,
+                -30.093932142180876
+              ],
+              [
+                -51.17437965099998,
+                -30.093917917180843
+              ],
+              [
+                -51.17424450599998,
+                -30.093955260180874
+              ],
+              [
+                -51.174112915999956,
+                -30.09378277118085
+              ],
+              [
+                -51.174070238999946,
+                -30.0936849681809
+              ],
+              [
+                -51.174004443999934,
+                -30.093564048180863
+              ],
+              [
+                -51.17393687099997,
+                -30.09358538718087
+              ],
+              [
+                -51.17395287499994,
+                -30.093875239180843
+              ],
+              [
+                -51.174127141999975,
+                -30.094165091180876
+              ],
+              [
+                -51.17412002899993,
+                -30.094442496180836
+              ],
+              [
+                -51.174264065999985,
+                -30.09468433618082
+              ],
+              [
+                -51.17436364699994,
+                -30.09483548618084
+              ],
+              [
+                -51.17454680499998,
+                -30.095070213180875
+              ],
+              [
+                -51.17485443999993,
+                -30.09500086118084
+              ],
+              [
+                -51.17484554899995,
+                -30.094778582180837
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "attributes": {
+          "grau_risco": "Muito alto",
           "local": "Rua da Represa, Bairro Cel. Aparício Borges / Rua Condor,  Bairro Vila João Pessoa",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 1348.0,
-          "num_domi": 354.0,
-          "num_edif": 337.0,
+          "num_pess": 1348,
+          "num_domi": 354,
+          "num_edif": 337,
           "data_setor": 1664755200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -1427,12 +1707,12 @@
           "local": "Rua Guanabara, Bairro Cascata",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 284.0,
-          "num_domi": 52.0,
-          "num_edif": 71.0,
+          "num_pess": 284,
+          "num_domi": 52,
+          "num_edif": 71,
           "data_setor": 1664841600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -1547,12 +1827,12 @@
           "local": "Acesso pontilhão, Bairro Cascata",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 104.0,
-          "num_domi": 32.0,
-          "num_edif": 26.0,
+          "num_pess": 104,
+          "num_domi": 32,
+          "num_edif": 26,
           "data_setor": 1664841600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -1691,296 +1971,16 @@
       },
       {
         "attributes": {
-          "grau_risco": "Muito alto",
-          "local": "Rua Dona Mosa, Bairro Cascata",
-          "tipolo_g1": "Enxurrada",
-          "tipolo_e1": null,
-          "num_pess": 220.0,
-          "num_domi": 41.0,
-          "num_edif": 55.0,
-          "data_setor": 1664841600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
-        },
-        "geometry": {
-          "rings": [
-            [
-              [
-                -51.179936633999944,
-                -30.09036633818093
-              ],
-              [
-                -51.18012334899998,
-                -30.09025430918096
-              ],
-              [
-                -51.18028739099998,
-                -30.090198294180894
-              ],
-              [
-                -51.18044343099996,
-                -30.090198294180908
-              ],
-              [
-                -51.18061414199997,
-                -30.090143614180906
-              ],
-              [
-                -51.18075951199996,
-                -30.090119608180913
-              ],
-              [
-                -51.180802245999985,
-                -30.090123025180944
-              ],
-              [
-                -51.18100898399996,
-                -30.090023140180932
-              ],
-              [
-                -51.18121107699994,
-                -30.089890735180955
-              ],
-              [
-                -51.18141316899994,
-                -30.089832662180964
-              ],
-              [
-                -51.18141084599995,
-                -30.08980014218091
-              ],
-              [
-                -51.181554865999935,
-                -30.089725809180926
-              ],
-              [
-                -51.18158738599993,
-                -30.08978155918093
-              ],
-              [
-                -51.18165242799995,
-                -30.089725809180926
-              ],
-              [
-                -51.181640812999945,
-                -30.089674705180958
-              ],
-              [
-                -51.181712822999934,
-                -30.08962592418094
-              ],
-              [
-                -51.181815030999985,
-                -30.089556237180926
-              ],
-              [
-                -51.181975310999974,
-                -30.08949584218094
-              ],
-              [
-                -51.181954404999935,
-                -30.089423832180938
-              ],
-              [
-                -51.18208448699994,
-                -30.089391311180968
-              ],
-              [
-                -51.18217043499993,
-                -30.089351822180944
-              ],
-              [
-                -51.18208913299997,
-                -30.08921244818094
-              ],
-              [
-                -51.18212397699995,
-                -30.089175281180918
-              ],
-              [
-                -51.18206822699995,
-                -30.089093980180948
-              ],
-              [
-                -51.181911430999946,
-                -30.089195607180944
-              ],
-              [
-                -51.18175579699994,
-                -30.089200253180927
-              ],
-              [
-                -51.181449173999965,
-                -30.089400022180918
-              ],
-              [
-                -51.18097762499997,
-                -30.089774009180896
-              ],
-              [
-                -51.18091555299998,
-                -30.089643485180925
-              ],
-              [
-                -51.180758178999945,
-                -30.089683496180935
-              ],
-              [
-                -51.18071016599998,
-                -30.089720838180916
-              ],
-              [
-                -51.18039808599997,
-                -30.089836868180935
-              ],
-              [
-                -51.180234043999974,
-                -30.08988221318092
-              ],
-              [
-                -51.179912627999954,
-                -30.090120941180913
-              ],
-              [
-                -51.17985661399995,
-                -30.090082265180946
-              ],
-              [
-                -51.179807267999934,
-                -30.09011827418092
-              ],
-              [
-                -51.179861948999985,
-                -30.090168954180935
-              ],
-              [
-                -51.179801932999965,
-                -30.09023163618091
-              ],
-              [
-                -51.179936633999944,
-                -30.09036633818093
-              ]
-            ]
-          ]
-        }
-      },
-      {
-        "attributes": {
-          "grau_risco": "Alto",
-          "local": "Rua Rogério, Beco 6 e Beco 5, Bairro Cascata",
-          "tipolo_g1": "Enxurrada",
-          "tipolo_e1": null,
-          "num_pess": 184.0,
-          "num_domi": 32.0,
-          "num_edif": 47.0,
-          "data_setor": 1664841600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
-        },
-        "geometry": {
-          "rings": [
-            [
-              [
-                -51.17484554899995,
-                -30.094778582180837
-              ],
-              [
-                -51.174765527999966,
-                -30.094559859180848
-              ],
-              [
-                -51.174868665999945,
-                -30.094399818180836
-              ],
-              [
-                -51.17497358199996,
-                -30.094234442180856
-              ],
-              [
-                -51.17492379099997,
-                -30.09394636818089
-              ],
-              [
-                -51.174434776999924,
-                -30.09390369118089
-              ],
-              [
-                -51.174402767999936,
-                -30.093932142180876
-              ],
-              [
-                -51.17437965099998,
-                -30.093917917180843
-              ],
-              [
-                -51.17424450599998,
-                -30.093955260180874
-              ],
-              [
-                -51.174112915999956,
-                -30.09378277118085
-              ],
-              [
-                -51.174070238999946,
-                -30.0936849681809
-              ],
-              [
-                -51.174004443999934,
-                -30.093564048180863
-              ],
-              [
-                -51.17393687099997,
-                -30.09358538718087
-              ],
-              [
-                -51.17395287499994,
-                -30.093875239180843
-              ],
-              [
-                -51.174127141999975,
-                -30.094165091180876
-              ],
-              [
-                -51.17412002899993,
-                -30.094442496180836
-              ],
-              [
-                -51.174264065999985,
-                -30.09468433618082
-              ],
-              [
-                -51.17436364699994,
-                -30.09483548618084
-              ],
-              [
-                -51.17454680499998,
-                -30.095070213180875
-              ],
-              [
-                -51.17485443999993,
-                -30.09500086118084
-              ],
-              [
-                -51.17484554899995,
-                -30.094778582180837
-              ]
-            ]
-          ]
-        }
-      },
-      {
-        "attributes": {
           "grau_risco": "Alto",
           "local": "Estrada Embratel e Rua Maria Lúcia Petit, Bairro Cascata",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 580.0,
-          "num_domi": 118.0,
-          "num_edif": 145.0,
+          "num_pess": 580,
+          "num_domi": 118,
+          "num_edif": 145,
           "data_setor": 1664841600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -2159,12 +2159,12 @@
           "local": "Rua Ernesto Araújo e Rua Vidal de Negreiros, Bairro Vila São José",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 992.0,
-          "num_domi": 346.0,
-          "num_edif": 248.0,
+          "num_pess": 992,
+          "num_domi": 346,
+          "num_edif": 248,
           "data_setor": 1664841600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -2411,12 +2411,12 @@
           "local": "Rua Martins de Lima e Rua Pereira Albiapina, Bairro Vila São José",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 80.0,
-          "num_domi": 13.0,
-          "num_edif": 20.0,
+          "num_pess": 80,
+          "num_domi": 13,
+          "num_edif": 20,
           "data_setor": 1664755200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -2479,12 +2479,12 @@
           "local": "Beco Zafari e Rua Gregório Pérez, Bairro Cavalhada",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 80.0,
-          "num_domi": 11.0,
-          "num_edif": 20.0,
+          "num_pess": 80,
+          "num_domi": 11,
+          "num_edif": 20,
           "data_setor": 1653436800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -2623,12 +2623,12 @@
           "local": "Rua Quintaban e Rua São Luis, Bairro Cel. Aparício Borges",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 292.0,
-          "num_domi": 58.0,
-          "num_edif": 63.0,
+          "num_pess": 292,
+          "num_domi": 58,
+          "num_edif": 63,
           "data_setor": 1664755200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -2735,12 +2735,12 @@
           "local": "Rua Dona Firmina e Rua Martins de Lima, Bairro Vila São José",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 552.0,
-          "num_domi": 134.0,
-          "num_edif": 138.0,
+          "num_pess": 552,
+          "num_domi": 134,
+          "num_edif": 138,
           "data_setor": 1664755200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -3043,12 +3043,12 @@
           "local": "Rua Soldado Abílio e Rua Chácara dos Bombeiros, Bairro Cel. Aparício Borges",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 244.0,
-          "num_domi": 66.0,
-          "num_edif": 61.0,
+          "num_pess": 244,
+          "num_domi": 66,
+          "num_edif": 61,
           "data_setor": 1664755200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -3123,12 +3123,12 @@
           "local": "Rua Santa Teresa e Beco Três, Bairro Vila São José",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 928.0,
-          "num_domi": 348.0,
-          "num_edif": 232.0,
+          "num_pess": 928,
+          "num_domi": 348,
+          "num_edif": 232,
           "data_setor": 1664755200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -3243,12 +3243,12 @@
           "local": "Rua José Gonçalves, Bairro Cel. Aparício Borges",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 260.0,
-          "num_domi": 48.0,
-          "num_edif": 65.0,
+          "num_pess": 260,
+          "num_domi": 48,
+          "num_edif": 65,
           "data_setor": 1664755200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -3359,12 +3359,12 @@
           "local": "Beco 3, Rua Santa Isabel e Rua Men de Sá, Bairro Bom Jesus",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 216.0,
-          "num_domi": 90.0,
-          "num_edif": 54.0,
+          "num_pess": 216,
+          "num_domi": 90,
+          "num_edif": 54,
           "data_setor": 1653436800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -4219,12 +4219,12 @@
           "local": "Rua Pio X, Rua Alfredo Ferreira Rodrigues, Rua Y e Rua V, Bairro Bom Jesus",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 508.0,
-          "num_domi": 62.0,
-          "num_edif": 127.0,
+          "num_pess": 508,
+          "num_domi": 62,
+          "num_edif": 127,
           "data_setor": 1653436800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -4876,15 +4876,79 @@
       {
         "attributes": {
           "grau_risco": "Alto",
+          "local": "Rua Rocco Aloise, Bairro Sarandi",
+          "tipolo_g1": "Inundação",
+          "tipolo_e1": null,
+          "num_pess": 44,
+          "num_domi": 12,
+          "num_edif": 11,
+          "data_setor": 1647993600000,
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
+        },
+        "geometry": {
+          "rings": [
+            [
+              [
+                -51.13231653999998,
+                -29.995538596182474
+              ],
+              [
+                -51.13245667799998,
+                -29.995790496182494
+              ],
+              [
+                -51.13302474799997,
+                -29.9955430821825
+              ],
+              [
+                -51.13310829699998,
+                -29.9955050701825
+              ],
+              [
+                -51.13314809199994,
+                -29.995584088182493
+              ],
+              [
+                -51.133303392999956,
+                -29.99551323418249
+              ],
+              [
+                -51.13327179699996,
+                -29.995441762182498
+              ],
+              [
+                -51.13358156999993,
+                -29.99530293318247
+              ],
+              [
+                -51.13345283399997,
+                -29.995062142182512
+              ],
+              [
+                -51.13294269499994,
+                -29.995278758182497
+              ],
+              [
+                -51.13231653999998,
+                -29.995538596182474
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "attributes": {
+          "grau_risco": "Alto",
           "local": "Beco E e Beco G, Bairro Partenon",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 216.0,
-          "num_domi": 39.0,
-          "num_edif": 54.0,
+          "num_pess": 216,
+          "num_domi": 39,
+          "num_edif": 54,
           "data_setor": 1653264000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -5095,12 +5159,12 @@
           "local": "Acesso E e Beco J, Bairro Partenon",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 28.0,
-          "num_domi": 1.0,
-          "num_edif": 7.0,
+          "num_pess": 28,
+          "num_domi": 1,
+          "num_edif": 7,
           "data_setor": 1653264000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -5243,12 +5307,12 @@
           "local": "Rua Antônio da Silva, Rua João de Araújo e Rua Cel. Timóteo, Bairro Cristal",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 1912.0,
-          "num_domi": 202.0,
-          "num_edif": 478.0,
+          "num_pess": 1912,
+          "num_domi": 202,
+          "num_edif": 478,
           "data_setor": 1653436800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -5727,12 +5791,12 @@
           "local": "Rua Santa Flora e Rua Barbosa Neto, Bairro Cavalhada",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 64.0,
-          "num_domi": 10.0,
-          "num_edif": 16.0,
+          "num_pess": 64,
+          "num_domi": 10,
+          "num_edif": 16,
           "data_setor": 1653436800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -5867,12 +5931,12 @@
           "local": "Alameda P, Rua F e Travessa U, Bairro Bom Jesus",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 328.0,
-          "num_domi": 30.0,
-          "num_edif": 82.0,
+          "num_pess": 328,
+          "num_domi": 30,
+          "num_edif": 82,
           "data_setor": 1653436800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -6303,12 +6367,12 @@
           "local": "Rua General Gomes Carneiro, Bairro Teresópolis",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 32.0,
-          "num_domi": 1.0,
-          "num_edif": 8.0,
+          "num_pess": 32,
+          "num_domi": 1,
+          "num_edif": 8,
           "data_setor": 1653350400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -6383,12 +6447,12 @@
           "local": "Rua Soldado José da Silva, Bairro Agronomia",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 240.0,
-          "num_domi": 43.0,
-          "num_edif": 60.0,
+          "num_pess": 240,
+          "num_domi": 43,
+          "num_edif": 60,
           "data_setor": 1653350400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -6503,12 +6567,12 @@
           "local": "Rua Soldado José da Silva, Bairro Agronomia",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 36.0,
-          "num_domi": 3.0,
-          "num_edif": 9.0,
+          "num_pess": 36,
+          "num_domi": 3,
+          "num_edif": 9,
           "data_setor": 1653350400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -6619,12 +6683,12 @@
           "local": "Rua Dois e Beco dos Marianos, Bairro Agronomia",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 136.0,
-          "num_domi": 31.0,
-          "num_edif": 34.0,
+          "num_pess": 136,
+          "num_domi": 31,
+          "num_edif": 34,
           "data_setor": 1648166400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -6731,12 +6795,12 @@
           "local": "Beco Cinco e Avenida Bento Gonçalves, Vila Esperança, Bairro Agronomia",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 640.0,
-          "num_domi": 151.0,
-          "num_edif": 160.0,
+          "num_pess": 640,
+          "num_domi": 151,
+          "num_edif": 160,
           "data_setor": 1653350400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -6887,12 +6951,12 @@
           "local": "Rua Encantadora e Rua Esplêndida, Bairro Partenon",
           "tipolo_g1": "Queda",
           "tipolo_e1": "Queda de blocos",
-          "num_pess": 648.0,
-          "num_domi": 110.0,
-          "num_edif": 162.0,
+          "num_pess": 648,
+          "num_domi": 110,
+          "num_edif": 162,
           "data_setor": 1653264000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -7175,12 +7239,12 @@
           "local": "Beco C, Bairro Partenon",
           "tipolo_g1": "Corrida de massa",
           "tipolo_e1": "Corrida de detritos",
-          "num_pess": 40.0,
-          "num_domi": 15.0,
-          "num_edif": 10.0,
+          "num_pess": 40,
+          "num_domi": 15,
+          "num_edif": 10,
           "data_setor": 1653264000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -7311,12 +7375,12 @@
           "local": "Rua A VI Tijuca, Bairro Agronomia",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 28.0,
-          "num_domi": 7.0,
-          "num_edif": 7.0,
+          "num_pess": 28,
+          "num_domi": 7,
+          "num_edif": 7,
           "data_setor": 1653264000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -7379,12 +7443,12 @@
           "local": "Avenida Bento Gonçalves, Bairro Agronomia",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 108.0,
-          "num_domi": 17.0,
-          "num_edif": 27.0,
+          "num_pess": 108,
+          "num_domi": 17,
+          "num_edif": 27,
           "data_setor": 1653264000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -7463,12 +7527,12 @@
           "local": "Rua Colina, Trilha do Morro Santana, Bairro Jardim Carvalho",
           "tipolo_g1": "Queda",
           "tipolo_e1": "Queda de blocos",
-          "num_pess": 20.0,
-          "num_domi": 5.0,
-          "num_edif": 5.0,
+          "num_pess": 20,
+          "num_domi": 5,
+          "num_edif": 5,
           "data_setor": 1653350400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -7531,12 +7595,12 @@
           "local": "Rua Aristides Rosa e Avenida da Colina, Bairro Jardim Carvalho",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 1788.0,
-          "num_domi": 349.0,
-          "num_edif": 447.0,
+          "num_pess": 1788,
+          "num_domi": 349,
+          "num_edif": 447,
           "data_setor": 1648166400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -8039,12 +8103,12 @@
           "local": "Beco Souza Costa, Bairro Jardim Carvalho",
           "tipolo_g1": "Corrida de massa",
           "tipolo_e1": "Corrida de detritos",
-          "num_pess": 308.0,
-          "num_domi": 51.0,
-          "num_edif": 77.0,
+          "num_pess": 308,
+          "num_domi": 51,
+          "num_edif": 77,
           "data_setor": 1653350400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -8279,12 +8343,12 @@
           "local": "Rua Aristides Rosa e Beco B, Bairo Jardim Carvalho",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 1476.0,
-          "num_domi": 233.0,
-          "num_edif": 369.0,
+          "num_pess": 1476,
+          "num_domi": 233,
+          "num_edif": 369,
           "data_setor": 1653350400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -8707,12 +8771,12 @@
           "local": "Rua Atenas e Rua Grécia, Bairro Jardim Carvalho",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 816.0,
-          "num_domi": 168.0,
-          "num_edif": 204.0,
+          "num_pess": 816,
+          "num_domi": 168,
+          "num_edif": 204,
           "data_setor": 1648166400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -9139,12 +9203,12 @@
           "local": "Beco dos Marianos, Bairro Jardim Carvalho",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 100.0,
-          "num_domi": 9.0,
-          "num_edif": 25.0,
+          "num_pess": 100,
+          "num_domi": 9,
+          "num_edif": 25,
           "data_setor": 1648166400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -9339,12 +9403,12 @@
           "local": "Rua Laudelino dos Santos, Bairro Jardim Carvalho",
           "tipolo_g1": "Queda",
           "tipolo_e1": "Queda de lascas",
-          "num_pess": 120.0,
-          "num_domi": 20.0,
-          "num_edif": 30.0,
+          "num_pess": 120,
+          "num_domi": 20,
+          "num_edif": 30,
           "data_setor": 1648166400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -9447,12 +9511,12 @@
           "local": "Travessa A VI Grécia, Bairro Jardim Carvalho",
           "tipolo_g1": "Corrida de massa",
           "tipolo_e1": "Corrida de detritos",
-          "num_pess": 208.0,
-          "num_domi": 32.0,
-          "num_edif": 52.0,
+          "num_pess": 208,
+          "num_domi": 32,
+          "num_edif": 52,
           "data_setor": 1648166400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -9591,12 +9655,12 @@
           "local": "Rua Alfazema e Rua Seis, Bairro Morro Santana",
           "tipolo_g1": "Corrida de massa",
           "tipolo_e1": "Corrida de detritos",
-          "num_pess": 1992.0,
-          "num_domi": 226.0,
-          "num_edif": 323.0,
+          "num_pess": 1992,
+          "num_domi": 226,
+          "num_edif": 323,
           "data_setor": 1647820800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -9991,12 +10055,12 @@
           "local": "Rua Dois e Beco das Pedreiras, Bairro Morro Santana",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 148.0,
-          "num_domi": 29.0,
-          "num_edif": 37.0,
+          "num_pess": 148,
+          "num_domi": 29,
+          "num_edif": 37,
           "data_setor": 1647820800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -10111,12 +10175,12 @@
           "local": "Rua das Laranjeiras, Vila Jardim Protásio Alves, Bairro Mário Quintana",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 136.0,
-          "num_domi": 2.0,
-          "num_edif": 34.0,
+          "num_pess": 136,
+          "num_domi": 2,
+          "num_edif": 34,
           "data_setor": 1647820800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -10299,12 +10363,12 @@
           "local": "Rua Professor Luiz Antônio Lopes e Rua Gildo de Freitas, Bairro Morro Santana",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 348.0,
-          "num_domi": 60.0,
-          "num_edif": 87.0,
+          "num_pess": 348,
+          "num_domi": 60,
+          "num_edif": 87,
           "data_setor": 1647820800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -10511,12 +10575,12 @@
           "local": "Beco Souza Costa, Bairro Jardim Carvalho",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 8.0,
-          "num_domi": 2.0,
-          "num_edif": 2.0,
+          "num_pess": 8,
+          "num_domi": 2,
+          "num_edif": 2,
           "data_setor": 1653350400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -10571,12 +10635,12 @@
           "local": "Beco Souza Costa, Rua Dois e Rua Três, Bairro Jardim Carvalho",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 392.0,
-          "num_domi": 58.0,
-          "num_edif": 98.0,
+          "num_pess": 392,
+          "num_domi": 58,
+          "num_edif": 98,
           "data_setor": 1653350400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -10727,12 +10791,12 @@
           "local": "Pedreira, Bairro Morro Santana",
           "tipolo_g1": "Queda",
           "tipolo_e1": "Queda de blocos",
-          "num_pess": 96.0,
-          "num_domi": 5.0,
-          "num_edif": 24.0,
+          "num_pess": 96,
+          "num_domi": 5,
+          "num_edif": 24,
           "data_setor": 1647820800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -10839,12 +10903,12 @@
           "local": "Beco 10 e Rua Cinco, Bairro Morro Santana",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 44.0,
-          "num_domi": 7.0,
-          "num_edif": 11.0,
+          "num_pess": 44,
+          "num_domi": 7,
+          "num_edif": 11,
           "data_setor": 1647820800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -10923,12 +10987,12 @@
           "local": "Rua Sezefredo Inácio de Oliveira e Rua Leopoldino José Santos, Bairro Passo das Pedras",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 284.0,
-          "num_domi": 48.0,
-          "num_edif": 71.0,
+          "num_pess": 284,
+          "num_domi": 48,
+          "num_edif": 71,
           "data_setor": 1648166400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -11163,12 +11227,12 @@
           "local": "Rua Fábio Luis Silveira, Bairro Passo das Pedras",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 168.0,
-          "num_domi": 29.0,
-          "num_edif": 42.0,
+          "num_pess": 168,
+          "num_domi": 29,
+          "num_edif": 42,
           "data_setor": 1648166400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -11315,12 +11379,12 @@
           "local": "Alameda do Bigode e Alameda Quinze, Bairro Mário Quintana",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 348.0,
-          "num_domi": 74.0,
-          "num_edif": 87.0,
+          "num_pess": 348,
+          "num_domi": 74,
+          "num_edif": 87,
           "data_setor": 1647820800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -11571,12 +11635,12 @@
           "local": "Avenida 10 de Maio e Rua P. Sete, Bairro Passo das Pedras",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 1912.0,
-          "num_domi": 416.0,
-          "num_edif": 478.0,
+          "num_pess": 1912,
+          "num_domi": 416,
+          "num_edif": 478,
           "data_setor": 1653264000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -11964,79 +12028,15 @@
       {
         "attributes": {
           "grau_risco": "Alto",
-          "local": "Rua Rocco Aloise, Bairro Sarandi",
-          "tipolo_g1": "Inundação",
-          "tipolo_e1": null,
-          "num_pess": 44.0,
-          "num_domi": 12.0,
-          "num_edif": 11.0,
-          "data_setor": 1647993600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
-        },
-        "geometry": {
-          "rings": [
-            [
-              [
-                -51.13231653999998,
-                -29.995538596182474
-              ],
-              [
-                -51.13245667799998,
-                -29.995790496182494
-              ],
-              [
-                -51.13302474799997,
-                -29.9955430821825
-              ],
-              [
-                -51.13310829699998,
-                -29.9955050701825
-              ],
-              [
-                -51.13314809199994,
-                -29.995584088182493
-              ],
-              [
-                -51.133303392999956,
-                -29.99551323418249
-              ],
-              [
-                -51.13327179699996,
-                -29.995441762182498
-              ],
-              [
-                -51.13358156999993,
-                -29.99530293318247
-              ],
-              [
-                -51.13345283399997,
-                -29.995062142182512
-              ],
-              [
-                -51.13294269499994,
-                -29.995278758182497
-              ],
-              [
-                -51.13231653999998,
-                -29.995538596182474
-              ]
-            ]
-          ]
-        }
-      },
-      {
-        "attributes": {
-          "grau_risco": "Alto",
           "local": "Avenida Dique, Bairro Sarandi",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 1988.0,
-          "num_domi": 294.0,
-          "num_edif": 497.0,
+          "num_pess": 1988,
+          "num_domi": 294,
+          "num_edif": 497,
           "data_setor": 1647993600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -12403,12 +12403,12 @@
           "local": "Rua Julio Stregue e Rua Osmar Gomes, Bairro Costa e Silva",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 612.0,
-          "num_domi": 101.0,
-          "num_edif": 153.0,
+          "num_pess": 612,
+          "num_domi": 101,
+          "num_edif": 153,
           "data_setor": 1648166400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -12607,12 +12607,12 @@
           "local": "Avenida Sarandi, Bairro Sarandi",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 584.0,
-          "num_domi": 129.0,
-          "num_edif": 146.0,
+          "num_pess": 584,
+          "num_domi": 129,
+          "num_edif": 146,
           "data_setor": 1648166400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -12695,12 +12695,12 @@
           "local": "R. Coqueiros, B. Rubem Berta / R. das Bromélias, B. Santa Rosa de Lima",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 440.0,
-          "num_domi": 78.0,
-          "num_edif": 110.0,
+          "num_pess": 440,
+          "num_domi": 78,
+          "num_edif": 110,
           "data_setor": 1647907200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -12903,12 +12903,12 @@
           "local": "Rua Romeu Paliosa, Bairro Santa Rosa de Lima",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 408.0,
-          "num_domi": 219.0,
-          "num_edif": 102.0,
+          "num_pess": 408,
+          "num_domi": 219,
+          "num_edif": 102,
           "data_setor": 1647907200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -12995,12 +12995,12 @@
           "local": "Rua Edmundo Artur Lamb, Bairro Rubem Berta",
           "tipolo_g1": "Erosão",
           "tipolo_e1": "Erosão de margem fluvial",
-          "num_pess": 80.0,
-          "num_domi": 22.0,
-          "num_edif": 20.0,
+          "num_pess": 80,
+          "num_domi": 22,
+          "num_edif": 20,
           "data_setor": 1647907200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -13103,12 +13103,12 @@
           "local": "Rua Coqueiros, Bairro Rubem Berta",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 132.0,
-          "num_domi": 12.0,
-          "num_edif": 33.0,
+          "num_pess": 132,
+          "num_domi": 12,
+          "num_edif": 33,
           "data_setor": 1647907200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -13199,12 +13199,12 @@
           "local": "Vila Império, Rua Ariano Vilar, Bairrro Santa Rosa de Lima",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 1092.0,
-          "num_domi": 191.0,
-          "num_edif": 273.0,
+          "num_pess": 1092,
+          "num_domi": 191,
+          "num_edif": 273,
           "data_setor": 1647907200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -13555,12 +13555,12 @@
           "local": "Rua Terezinha Leal Oliveira, Vila Safira, Bairro Mario Quintana",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 48.0,
-          "num_domi": 3.0,
-          "num_edif": 12.0,
+          "num_pess": 48,
+          "num_domi": 3,
+          "num_edif": 12,
           "data_setor": 1647820800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -13611,12 +13611,12 @@
           "local": "Avenida Caldeia, Bairro Santa Rosa de Lima",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 352.0,
-          "num_domi": 51.0,
-          "num_edif": 88.0,
+          "num_pess": 352,
+          "num_domi": 51,
+          "num_edif": 88,
           "data_setor": 1647993600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -13787,12 +13787,12 @@
           "local": "Av. Nossa Sra. Aparecida, B. Sarandi / R. Aparecida, B. Santa Rosa de Lima",
           "tipolo_g1": "Erosão",
           "tipolo_e1": "Erosão de margem fluvial",
-          "num_pess": 1180.0,
-          "num_domi": 159.0,
-          "num_edif": 295.0,
+          "num_pess": 1180,
+          "num_domi": 159,
+          "num_edif": 295,
           "data_setor": 1647907200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -14063,12 +14063,12 @@
           "local": "Rua Músico Nelson Ferreira, Bairro Cel. Aparício Borges",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 464.0,
-          "num_domi": 49.0,
-          "num_edif": 116.0,
+          "num_pess": 464,
+          "num_domi": 49,
+          "num_edif": 116,
           "data_setor": 1665446400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -14219,12 +14219,12 @@
           "local": "Acesso por Rua Irmã Nely, Comunidade Maria Degolada, Bairro Paternon",
           "tipolo_g1": "Queda",
           "tipolo_e1": "Queda de blocos",
-          "num_pess": 108.0,
-          "num_domi": 16.0,
-          "num_edif": 27.0,
+          "num_pess": 108,
+          "num_domi": 16,
+          "num_edif": 27,
           "data_setor": 1670889600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -14331,12 +14331,12 @@
           "local": "Rua Oddo Cazzulo e Beco do Tejo, Bairro Nonoai",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 972.0,
-          "num_domi": 386.0,
-          "num_edif": 243.0,
+          "num_pess": 972,
+          "num_domi": 386,
+          "num_edif": 243,
           "data_setor": 1664928000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -14519,12 +14519,12 @@
           "local": "Rua Octávio de Souza, Bairro Cristal / Beco do Sorriso, Bairro Nonoai",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 1544.0,
-          "num_domi": 513.0,
-          "num_edif": 386.0,
+          "num_pess": 1544,
+          "num_domi": 513,
+          "num_edif": 386,
           "data_setor": 1664928000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -15151,12 +15151,12 @@
           "local": "Estrada dos Alpes, Quilombo, Bairro Glória",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 1068.0,
-          "num_domi": 307.0,
-          "num_edif": 267.0,
+          "num_pess": 1068,
+          "num_domi": 307,
+          "num_edif": 267,
           "data_setor": 1664841600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -15279,12 +15279,12 @@
           "local": "Rua Planalto, Rua Cap. Padilha e Rua Santiago, Bairro Glória",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 452.0,
-          "num_domi": 116.0,
-          "num_edif": 113.0,
+          "num_pess": 452,
+          "num_domi": 116,
+          "num_edif": 113,
           "data_setor": 1665446400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -15475,12 +15475,12 @@
           "local": "Alameda Servidão e Estrada dos Batillanas, Bairro Cascata",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 464.0,
-          "num_domi": 193.0,
-          "num_edif": 116.0,
+          "num_pess": 464,
+          "num_domi": 193,
+          "num_edif": 116,
           "data_setor": 1664841600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -15815,12 +15815,12 @@
           "local": "Vila Graciliano Ramos, Estrada dos Alpes, Bairro Glória",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 472.0,
-          "num_domi": 93.0,
-          "num_edif": 118.0,
+          "num_pess": 472,
+          "num_domi": 93,
+          "num_edif": 118,
           "data_setor": 1665446400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -15947,12 +15947,12 @@
           "local": "Rua dos Unidos e Beco 2, Bairro Cel. Aparício Borges",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 372.0,
-          "num_domi": 60.0,
-          "num_edif": 93.0,
+          "num_pess": 372,
+          "num_domi": 60,
+          "num_edif": 93,
           "data_setor": 1665446400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -16055,12 +16055,12 @@
           "local": "Travessa Coronel Rego e Rua 3, Bairro Cel. Aparício Borges",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 544.0,
-          "num_domi": 262.0,
-          "num_edif": 136.0,
+          "num_pess": 544,
+          "num_domi": 262,
+          "num_edif": 136,
           "data_setor": 1665446400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -16227,12 +16227,12 @@
           "local": "Rua Colinas e Rua Jânio Quadros, Bairro Glória",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 672.0,
-          "num_domi": 134.0,
-          "num_edif": 168.0,
+          "num_pess": 672,
+          "num_domi": 134,
+          "num_edif": 168,
           "data_setor": 1665446400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -16411,12 +16411,12 @@
           "local": "Rua Claudionor Moraes, Bairro Glória",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento não especificado",
-          "num_pess": 1576.0,
-          "num_domi": 579.0,
-          "num_edif": 394.0,
+          "num_pess": 1576,
+          "num_domi": 579,
+          "num_edif": 394,
           "data_setor": 1665446400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -16775,12 +16775,12 @@
           "local": "Travessa do Espigão, Bairro Lami",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 1380.0,
-          "num_domi": 333.0,
-          "num_edif": 345.0,
+          "num_pess": 1380,
+          "num_domi": 333,
+          "num_edif": 345,
           "data_setor": 1649808000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -16855,12 +16855,12 @@
           "local": "Rua A, Loteamento Jardim Floresta, Bairro Extrema",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 2011.0,
-          "num_domi": 389.0,
-          "num_edif": 503.0,
+          "num_pess": 2011,
+          "num_domi": 389,
+          "num_edif": 503,
           "data_setor": 1649808000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -16943,12 +16943,12 @@
           "local": "Rua Túnel Verde, Bairro Ponta Grossa",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 768.0,
-          "num_domi": 137.0,
-          "num_edif": 192.0,
+          "num_pess": 768,
+          "num_domi": 137,
+          "num_edif": 192,
           "data_setor": 1670284800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -17043,12 +17043,12 @@
           "local": "Rua Álvaro Alvim, Bairro Rio Branco",
           "tipolo_g1": "Queda",
           "tipolo_e1": "Queda de blocos",
-          "num_pess": 196.0,
-          "num_domi": 1.0,
-          "num_edif": 1.0,
+          "num_pess": 196,
+          "num_domi": 1,
+          "num_edif": 1,
           "data_setor": 1670457600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -17087,12 +17087,12 @@
           "local": "Ac do Falcão e Rua Jacques Yves Costeau, Bairro Restinga",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 136.0,
-          "num_domi": 24.0,
-          "num_edif": 34.0,
+          "num_pess": 136,
+          "num_domi": 24,
+          "num_edif": 34,
           "data_setor": 1670284800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -17175,12 +17175,12 @@
           "local": "Rua Farroupilha, Comunidade Asa Branca, Bairro Sarandi",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 536.0,
-          "num_domi": 90.0,
-          "num_edif": 134.0,
+          "num_pess": 536,
+          "num_domi": 90,
+          "num_edif": 134,
           "data_setor": 1670284800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -17319,12 +17319,12 @@
           "local": "Rua São Francisco, Bairro Rubem Berta",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 328.0,
-          "num_domi": 56.0,
-          "num_edif": 82.0,
+          "num_pess": 328,
+          "num_domi": 56,
+          "num_edif": 82,
           "data_setor": 1647907200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -17551,12 +17551,12 @@
           "local": "Avenida Baltazar de Oliveira Garcia, Bairro Rubem Berta",
           "tipolo_g1": "Erosão",
           "tipolo_e1": "Erosão de margem fluvial",
-          "num_pess": 32.0,
-          "num_domi": 3.0,
-          "num_edif": 8.0,
+          "num_pess": 32,
+          "num_domi": 3,
+          "num_edif": 8,
           "data_setor": 1647907200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -17619,12 +17619,12 @@
           "local": "Avenida Protásio Alves, Bairro Mário Quintana",
           "tipolo_g1": "Erosão",
           "tipolo_e1": "Erosão de margem fluvial",
-          "num_pess": 8.0,
-          "num_domi": 1.0,
-          "num_edif": 2.0,
+          "num_pess": 8,
+          "num_domi": 1,
+          "num_edif": 2,
           "data_setor": 1647907200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -17667,12 +17667,12 @@
           "local": "Rua 9, Bairro Rubem Berta",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 1101.0,
-          "num_domi": 194.0,
-          "num_edif": 276.0,
+          "num_pess": 1101,
+          "num_domi": 194,
+          "num_edif": 276,
           "data_setor": 1647820800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -18195,12 +18195,12 @@
           "local": "Rua Sargento Vitório, Beco Saibreira, Bairro Cel. Aparício Borges",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 244.0,
-          "num_domi": 26.0,
-          "num_edif": 61.0,
+          "num_pess": 244,
+          "num_domi": 26,
+          "num_edif": 61,
           "data_setor": 1670803200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -18275,12 +18275,12 @@
           "local": "Rua Tenente Castelo, Vila João Pessoa",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 476.0,
-          "num_domi": 65.0,
-          "num_edif": 119.0,
+          "num_pess": 476,
+          "num_domi": 65,
+          "num_edif": 119,
           "data_setor": 1670803200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -18411,12 +18411,12 @@
           "local": "Travessa das Camélias, Bairro Cel. Aparício Borges",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 848.0,
-          "num_domi": 173.0,
-          "num_edif": 212.0,
+          "num_pess": 848,
+          "num_domi": 173,
+          "num_edif": 212,
           "data_setor": 1670803200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -18627,12 +18627,12 @@
           "local": "Rua Galdino Jesus dos Santos, Bairro Cel. Aparício Borges",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 2220.0,
-          "num_domi": 377.0,
-          "num_edif": 555.0,
+          "num_pess": 2220,
+          "num_domi": 377,
+          "num_edif": 555,
           "data_setor": 1670803200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -18840,15 +18840,71 @@
       {
         "attributes": {
           "grau_risco": "Alto",
+          "local": "Acesso por Rua 1, Loteamento Quinta do Portal, Bairro Lomba do Pinheiro",
+          "tipolo_g1": "Queda",
+          "tipolo_e1": "Queda de blocos",
+          "num_pess": 48,
+          "num_domi": 6,
+          "num_edif": 12,
+          "data_setor": 1652918400000,
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
+        },
+        "geometry": {
+          "rings": [
+            [
+              [
+                -51.14374364199995,
+                -30.10340019218072
+              ],
+              [
+                -51.143741181999985,
+                -30.10339896218072
+              ],
+              [
+                -51.143561595999984,
+                -30.102863896180732
+              ],
+              [
+                -51.143340188999964,
+                -30.1028921871807
+              ],
+              [
+                -51.14344720299994,
+                -30.10342725318071
+              ],
+              [
+                -51.14349517399995,
+                -30.103609299180714
+              ],
+              [
+                -51.14359726699996,
+                -30.103606839180696
+              ],
+              [
+                -51.14359849699997,
+                -30.1034592341807
+              ],
+              [
+                -51.14374364199995,
+                -30.10340019218072
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "attributes": {
+          "grau_risco": "Alto",
           "local": "Rua Capivari, Bairro Santa Teresa",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 1992.0,
-          "num_domi": 343.0,
-          "num_edif": 498.0,
+          "num_pess": 1992,
+          "num_domi": 343,
+          "num_edif": 498,
           "data_setor": 1670457600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -19147,12 +19203,12 @@
           "local": "Alameda da Fábrica, Vila Laranjeiras, Bairro Morro Santana",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 56.0,
-          "num_domi": 21.0,
-          "num_edif": 14.0,
+          "num_pess": 56,
+          "num_domi": 21,
+          "num_edif": 14,
           "data_setor": 1670284800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -19311,12 +19367,12 @@
           "local": "Travessa 25 de Julho, Bairro Vila São José",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 176.0,
-          "num_domi": 23.0,
-          "num_edif": 44.0,
+          "num_pess": 176,
+          "num_domi": 23,
+          "num_edif": 44,
           "data_setor": 1670457600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -19515,12 +19571,12 @@
           "local": "Vila da Pedreira, Bairro Cristal",
           "tipolo_g1": "Queda",
           "tipolo_e1": "Queda de blocos",
-          "num_pess": 404.0,
-          "num_domi": 29.0,
-          "num_edif": 101.0,
+          "num_pess": 404,
+          "num_domi": 29,
+          "num_edif": 101,
           "data_setor": 1670889600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -19763,12 +19819,12 @@
           "local": "Rua Nossa Senhora Aparecida, Ilha dos Marinheiros (Norte), Bairro Arquipélago",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 2244.0,
-          "num_domi": 294.0,
-          "num_edif": 561.0,
+          "num_pess": 2244,
+          "num_domi": 294,
+          "num_edif": 561,
           "data_setor": 1657584000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -20067,12 +20123,12 @@
           "local": "Ilha dos Marinheiros (Norte), Bairro Arquipélago",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 36.0,
-          "num_domi": 6.0,
-          "num_edif": 9.0,
+          "num_pess": 36,
+          "num_domi": 6,
+          "num_edif": 9,
           "data_setor": 1657584000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -20195,12 +20251,12 @@
           "local": "Rua João Inácio da Silveira, Ilha dos Marinheiros (Sul), Bairro Arquipélago",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 728.0,
-          "num_domi": 61.0,
-          "num_edif": 182.0,
+          "num_pess": 728,
+          "num_domi": 61,
+          "num_edif": 182,
           "data_setor": 1657670400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -20335,12 +20391,12 @@
           "local": "Rua João Inácio da Silveira, Ilha dos Marinheiros (Sul), Bairro Arquipélago",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 1676.0,
-          "num_domi": 280.0,
-          "num_edif": 419.0,
+          "num_pess": 1676,
+          "num_domi": 280,
+          "num_edif": 419,
           "data_setor": 1657670400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -20487,16 +20543,88 @@
       },
       {
         "attributes": {
+          "grau_risco": "Alto",
+          "local": "Rua Zalda Machado Torres, Loteamento Nova Barreto, Bairro Lomba do Pinheiro",
+          "tipolo_g1": "Enxurrada",
+          "tipolo_e1": null,
+          "num_pess": 148,
+          "num_domi": 11,
+          "num_edif": 37,
+          "data_setor": 1652918400000,
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
+        },
+        "geometry": {
+          "rings": [
+            [
+              [
+                -51.130360829999965,
+                -30.087313757180947
+              ],
+              [
+                -51.12996229699996,
+                -30.087360498180963
+              ],
+              [
+                -51.12989587499993,
+                -30.08755484418096
+              ],
+              [
+                -51.12989587499993,
+                -30.08763848718099
+              ],
+              [
+                -51.12998935799993,
+                -30.08808868118098
+              ],
+              [
+                -51.129945076999945,
+                -30.088155103180952
+              ],
+              [
+                -51.12997459799994,
+                -30.08835436918094
+              ],
+              [
+                -51.13012220199994,
+                -30.088585616180964
+              ],
+              [
+                -51.13022060499998,
+                -30.088556095180937
+              ],
+              [
+                -51.13072492099997,
+                -30.088497053180962
+              ],
+              [
+                -51.13050351399995,
+                -30.088051780180937
+              ],
+              [
+                -51.13041249099996,
+                -30.087638487181003
+              ],
+              [
+                -51.130360829999965,
+                -30.087313757180947
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "attributes": {
           "grau_risco": "Muito alto",
           "local": "Avenida Niterói, Bairro Medianeira",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 20.0,
-          "num_domi": 4.0,
-          "num_edif": 5.0,
+          "num_pess": 20,
+          "num_domi": 4,
+          "num_edif": 5,
           "data_setor": 1657756800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -20563,12 +20691,12 @@
           "local": "Avenida Vicente Monteggia, Bairro Vila Nova",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 36.0,
-          "num_domi": 7.0,
-          "num_edif": 9.0,
+          "num_pess": 36,
+          "num_domi": 7,
+          "num_edif": 9,
           "data_setor": 1657756800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -20627,12 +20755,12 @@
           "local": "Rua Saco do Cabral, Vila da Beira Rio, Bairro Farrapos",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 284.0,
-          "num_domi": 48.0,
-          "num_edif": 71.0,
+          "num_pess": 284,
+          "num_domi": 48,
+          "num_edif": 71,
           "data_setor": 1657756800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -20847,12 +20975,12 @@
           "local": "Avenida Dique 2, Bairro Anchieta",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 236.0,
-          "num_domi": 49.0,
-          "num_edif": 59.0,
+          "num_pess": 236,
+          "num_domi": 49,
+          "num_edif": 59,
           "data_setor": 1657756800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -20895,12 +21023,12 @@
           "local": "Beco 30 / Rua Paraná, Ilha das Flores (Norte), Bairro Arquipélago",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 788.0,
-          "num_domi": 99.0,
-          "num_edif": 197.0,
+          "num_pess": 788,
+          "num_domi": 99,
+          "num_edif": 197,
           "data_setor": 1657497600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -21079,12 +21207,12 @@
           "local": "Rua dos Pescadores, Ilha das Flores (Norte), Bairro Arquipélago",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 388.0,
-          "num_domi": 66.0,
-          "num_edif": 97.0,
+          "num_pess": 388,
+          "num_domi": 66,
+          "num_edif": 97,
           "data_setor": 1657497600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -21243,12 +21371,12 @@
           "local": "Rua Mexiana, Ilha da Pintada, Bairro Arquipélago",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 168.0,
-          "num_domi": 22.0,
-          "num_edif": 42.0,
+          "num_pess": 168,
+          "num_domi": 22,
+          "num_edif": 42,
           "data_setor": 1657497600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -21335,12 +21463,12 @@
           "local": "Rua dos Pescadores, Ilha das Flores (Sul), Bairro Arquipélago",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 888.0,
-          "num_domi": 104.0,
-          "num_edif": 222.0,
+          "num_pess": 888,
+          "num_domi": 104,
+          "num_edif": 222,
           "data_setor": 1657497600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -21503,12 +21631,12 @@
           "local": "Ilha do Pavão (Sul), Bairro Arquipélago",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 356.0,
-          "num_domi": 47.0,
-          "num_edif": 89.0,
+          "num_pess": 356,
+          "num_domi": 47,
+          "num_edif": 89,
           "data_setor": 1657670400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -21719,12 +21847,12 @@
           "local": "Ilha do Pavão (Norte), Bairro Arquipélago",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 464.0,
-          "num_domi": 73.0,
-          "num_edif": 116.0,
+          "num_pess": 464,
+          "num_domi": 73,
+          "num_edif": 116,
           "data_setor": 1657670400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -21855,12 +21983,12 @@
           "local": "Rua do Pescador, Ilha das Flores (Sul), Bairro Arquipélago",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 1896.0,
-          "num_domi": 432.0,
-          "num_edif": 474.0,
+          "num_pess": 1896,
+          "num_domi": 432,
+          "num_edif": 474,
           "data_setor": 1657584000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -22299,12 +22427,12 @@
           "local": "Rua 4B, Condomínio Amoflores, Ilha das Flores (Norte), Bairro Arquipélago",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 376.0,
-          "num_domi": 24.0,
-          "num_edif": 94.0,
+          "num_pess": 376,
+          "num_domi": 24,
+          "num_edif": 94,
           "data_setor": 1657497600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -22428,143 +22556,15 @@
       {
         "attributes": {
           "grau_risco": "Alto",
-          "local": "Acesso por Rua 1, Loteamento Quinta do Portal, Bairro Lomba do Pinheiro",
-          "tipolo_g1": "Queda",
-          "tipolo_e1": "Queda de blocos",
-          "num_pess": 48.0,
-          "num_domi": 6.0,
-          "num_edif": 12.0,
-          "data_setor": 1652918400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
-        },
-        "geometry": {
-          "rings": [
-            [
-              [
-                -51.14374364199995,
-                -30.10340019218072
-              ],
-              [
-                -51.143741181999985,
-                -30.10339896218072
-              ],
-              [
-                -51.143561595999984,
-                -30.102863896180732
-              ],
-              [
-                -51.143340188999964,
-                -30.1028921871807
-              ],
-              [
-                -51.14344720299994,
-                -30.10342725318071
-              ],
-              [
-                -51.14349517399995,
-                -30.103609299180714
-              ],
-              [
-                -51.14359726699996,
-                -30.103606839180696
-              ],
-              [
-                -51.14359849699997,
-                -30.1034592341807
-              ],
-              [
-                -51.14374364199995,
-                -30.10340019218072
-              ]
-            ]
-          ]
-        }
-      },
-      {
-        "attributes": {
-          "grau_risco": "Alto",
-          "local": "Rua Zalda Machado Torres, Loteamento Nova Barreto, Bairro Lomba do Pinheiro",
-          "tipolo_g1": "Enxurrada",
-          "tipolo_e1": null,
-          "num_pess": 148.0,
-          "num_domi": 11.0,
-          "num_edif": 37.0,
-          "data_setor": 1652918400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
-        },
-        "geometry": {
-          "rings": [
-            [
-              [
-                -51.130360829999965,
-                -30.087313757180947
-              ],
-              [
-                -51.12996229699996,
-                -30.087360498180963
-              ],
-              [
-                -51.12989587499993,
-                -30.08755484418096
-              ],
-              [
-                -51.12989587499993,
-                -30.08763848718099
-              ],
-              [
-                -51.12998935799993,
-                -30.08808868118098
-              ],
-              [
-                -51.129945076999945,
-                -30.088155103180952
-              ],
-              [
-                -51.12997459799994,
-                -30.08835436918094
-              ],
-              [
-                -51.13012220199994,
-                -30.088585616180964
-              ],
-              [
-                -51.13022060499998,
-                -30.088556095180937
-              ],
-              [
-                -51.13072492099997,
-                -30.088497053180962
-              ],
-              [
-                -51.13050351399995,
-                -30.088051780180937
-              ],
-              [
-                -51.13041249099996,
-                -30.087638487181003
-              ],
-              [
-                -51.130360829999965,
-                -30.087313757180947
-              ]
-            ]
-          ]
-        }
-      },
-      {
-        "attributes": {
-          "grau_risco": "Alto",
           "local": "Rua Pôr do Sol, Bairro Lomba do Pinheiro",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 524.0,
-          "num_domi": 66.0,
-          "num_edif": 131.0,
+          "num_pess": 524,
+          "num_domi": 66,
+          "num_edif": 131,
           "data_setor": 1652572800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -22879,12 +22879,12 @@
           "local": "Rua Paulo Guilherme Lourenço, Loteamento Quinta do Portal, Bairro Lomba do Pinheiro",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 1080.0,
-          "num_domi": 112.0,
-          "num_edif": 270.0,
+          "num_pess": 1080,
+          "num_domi": 112,
+          "num_edif": 270,
           "data_setor": 1652918400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -23219,12 +23219,12 @@
           "local": "Rua Marinheiros, Ilha Mauá, Bairro Arquipélago",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 448.0,
-          "num_domi": 85.0,
-          "num_edif": 112.0,
+          "num_pess": 448,
+          "num_domi": 85,
+          "num_edif": 112,
           "data_setor": 1657497600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -23443,12 +23443,12 @@
           "local": "Avenida Presidente Vargas, Ilha da Pintada, Bairro Arquipélago",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 8064.0,
-          "num_domi": 1415.0,
-          "num_edif": 2016.0,
+          "num_pess": 8064,
+          "num_domi": 1415,
+          "num_edif": 2016,
           "data_setor": 1657497600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -23859,12 +23859,12 @@
           "local": "Rua João Antônio Lopes, Vila Herdeiros, Bairro Lomba do Pinheiro",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 592.0,
-          "num_domi": 78.0,
-          "num_edif": 148.0,
+          "num_pess": 592,
+          "num_domi": 78,
+          "num_edif": 148,
           "data_setor": 1653004800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -24119,12 +24119,12 @@
           "local": "Rua Rio Grande, Bairro Campo Novo",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 676.0,
-          "num_domi": 81.0,
-          "num_edif": 169.0,
+          "num_pess": 676,
+          "num_domi": 81,
+          "num_edif": 169,
           "data_setor": 1653004800000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -24527,12 +24527,12 @@
           "local": "Rua Dr. Marques Pereira, Morro do Adelar, Bairro Aberta dos Morros",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 208.0,
-          "num_domi": 11.0,
-          "num_edif": 52.0,
+          "num_pess": 208,
+          "num_domi": 11,
+          "num_edif": 52,
           "data_setor": 1652659200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -24631,12 +24631,12 @@
           "local": "Rua Rodrigo Pavan e Rua Alberto do Canto, Morro do Adelar, Bairro Aberta dos Morros",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 684.0,
-          "num_domi": 117.0,
-          "num_edif": 171.0,
+          "num_pess": 684,
+          "num_domi": 117,
+          "num_edif": 171,
           "data_setor": 1652659200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -24771,12 +24771,12 @@
           "local": "Rua Wlanir Porto, Vila dos Sargentos, Bairro Serraria",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 284.0,
-          "num_domi": 29.0,
-          "num_edif": 71.0,
+          "num_pess": 284,
+          "num_domi": 29,
+          "num_edif": 71,
           "data_setor": 1649894400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -24971,12 +24971,12 @@
           "local": "Rua Dois, Beco do Guará, Bairro Guarujá",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 428.0,
-          "num_domi": 46.0,
-          "num_edif": 107.0,
+          "num_pess": 428,
+          "num_domi": 46,
+          "num_edif": 107,
           "data_setor": 1652659200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -25063,12 +25063,12 @@
           "local": "Rua Piratininga, Bairro Lomba do Pinheiro",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 184.0,
-          "num_domi": 10.0,
-          "num_edif": 46.0,
+          "num_pess": 184,
+          "num_domi": 10,
+          "num_edif": 46,
           "data_setor": 1652659200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -25219,12 +25219,12 @@
           "local": "Rua Piratininga, Bairro Lomba do Pinheiro",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 292.0,
-          "num_domi": 20.0,
-          "num_edif": 73.0,
+          "num_pess": 292,
+          "num_domi": 20,
+          "num_edif": 73,
           "data_setor": 1652659200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -25427,12 +25427,12 @@
           "local": "Rua Rodrigo Pavan, Bairro Aberta dos Morros",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 48.0,
-          "num_domi": 8.0,
-          "num_edif": 12.0,
+          "num_pess": 48,
+          "num_domi": 8,
+          "num_edif": 12,
           "data_setor": 1652659200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -25519,12 +25519,12 @@
           "local": "Rua Santa Catarina, Bairro Lomba do Pinheiro",
           "tipolo_g1": "Queda",
           "tipolo_e1": "Queda de blocos",
-          "num_pess": 1812.0,
-          "num_domi": 423.0,
-          "num_edif": 453.0,
+          "num_pess": 1812,
+          "num_domi": 423,
+          "num_edif": 453,
           "data_setor": 1652659200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -25699,12 +25699,12 @@
           "local": "Ruas Custódio J. Mello e Rua Leodoro Pereira da Silva, Vila dos Sargentos, Bairro Serraria",
           "tipolo_g1": "Queda",
           "tipolo_e1": "Queda de blocos",
-          "num_pess": 504.0,
-          "num_domi": 71.0,
-          "num_edif": 126.0,
+          "num_pess": 504,
+          "num_domi": 71,
+          "num_edif": 126,
           "data_setor": 1649894400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -25835,12 +25835,12 @@
           "local": "Rua C, Vila dos Sargentos, Bairro Serraria",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 264.0,
-          "num_domi": 40.0,
-          "num_edif": 66.0,
+          "num_pess": 264,
+          "num_domi": 40,
+          "num_edif": 66,
           "data_setor": 1649894400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -25975,12 +25975,12 @@
           "local": "Avenida Guaíba, Bairro Guarujá",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 520.0,
-          "num_domi": 78.0,
-          "num_edif": 130.0,
+          "num_pess": 520,
+          "num_domi": 78,
+          "num_edif": 130,
           "data_setor": 1649894400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -26079,12 +26079,12 @@
           "local": "Rua Geralda dos Santos Moreira e Rua Leodoro Pereira da Silva, Vila dos Sargentos, Bairro Serraria",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 956.0,
-          "num_domi": 50.0,
-          "num_edif": 239.0,
+          "num_pess": 956,
+          "num_domi": 50,
+          "num_edif": 239,
           "data_setor": 1649894400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -26491,12 +26491,12 @@
           "local": "Rua Wlanir Porto, Vila dos Sargentos, Bairro Serraria",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 416.0,
-          "num_domi": 77.0,
-          "num_edif": 104.0,
+          "num_pess": 416,
+          "num_domi": 77,
+          "num_edif": 104,
           "data_setor": 1649894400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -26675,12 +26675,12 @@
           "local": "Ruas Wlanir Porto e Rua Nelson Dalmas, Vila dos Sargentos, Bairro Serraria",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 368.0,
-          "num_domi": 47.0,
-          "num_edif": 92.0,
+          "num_pess": 368,
+          "num_domi": 47,
+          "num_edif": 92,
           "data_setor": 1649894400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -26923,12 +26923,12 @@
           "local": "Rua L, Vila dos Sargentos, Bairro Serraria",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 132.0,
-          "num_domi": 26.0,
-          "num_edif": 33.0,
+          "num_pess": 132,
+          "num_domi": 26,
+          "num_edif": 33,
           "data_setor": 1649894400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -27023,12 +27023,12 @@
           "local": "Rua Olinda Prestes, Vila dos Sargentos, Bairro Serraria",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 36.0,
-          "num_domi": 9.0,
-          "num_edif": 9.0,
+          "num_pess": 36,
+          "num_domi": 9,
+          "num_edif": 9,
           "data_setor": 1649894400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -27127,12 +27127,12 @@
           "local": "Rua T, Rincão da Lagoa, Bairro Restinga",
           "tipolo_g1": "Erosão",
           "tipolo_e1": "Erosão de margem fluvial",
-          "num_pess": 4.0,
-          "num_domi": 1.0,
-          "num_edif": 1.0,
+          "num_pess": 4,
+          "num_domi": 1,
+          "num_edif": 1,
           "data_setor": 1649721600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -27167,12 +27167,12 @@
           "local": "Acesso Um a partir da Rua Bispo Marino Prudencio Moreira, Bairro Restinga",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 412.0,
-          "num_domi": 47.0,
-          "num_edif": 103.0,
+          "num_pess": 412,
+          "num_domi": 47,
+          "num_edif": 103,
           "data_setor": 1649635200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -27479,12 +27479,12 @@
           "local": "Rua 7, Bairro Pitinga",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": "Deslizamento planar",
-          "num_pess": 72.0,
-          "num_domi": 5.0,
-          "num_edif": 18.0,
+          "num_pess": 72,
+          "num_domi": 5,
+          "num_edif": 18,
           "data_setor": 1649808000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -27591,12 +27591,12 @@
           "local": "Estrada João Antônio Silveira, Bairro Pitinga",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 236.0,
-          "num_domi": 24.0,
-          "num_edif": 59.0,
+          "num_pess": 236,
+          "num_domi": 24,
+          "num_edif": 59,
           "data_setor": 1649808000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -27687,12 +27687,12 @@
           "local": "Avenida Juca Batista, Ponte da Gabiroba, Bairro Hípica",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 1428.0,
-          "num_domi": 251.0,
-          "num_edif": 357.0,
+          "num_pess": 1428,
+          "num_domi": 251,
+          "num_edif": 357,
           "data_setor": 1649808000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -27767,12 +27767,12 @@
           "local": "Rua Dorival Castilhos Machado, Bairro Hípica ",
           "tipolo_g1": "Inundação",
           "tipolo_e1": null,
-          "num_pess": 1404.0,
-          "num_domi": 421.0,
-          "num_edif": 351.0,
+          "num_pess": 1404,
+          "num_domi": 421,
+          "num_edif": 351,
           "data_setor": 1649808000000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -27831,12 +27831,12 @@
           "local": "Alameda C, Bairro Restinga",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 260.0,
-          "num_domi": 28.0,
-          "num_edif": 65.0,
+          "num_pess": 260,
+          "num_domi": 28,
+          "num_edif": 65,
           "data_setor": 1649635200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -28615,12 +28615,12 @@
           "local": "Rua Tim Lopes e Rua F, Bairro Restinga",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 404.0,
-          "num_domi": 44.0,
-          "num_edif": 101.0,
+          "num_pess": 404,
+          "num_domi": 44,
+          "num_edif": 101,
           "data_setor": 1649721600000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -28763,12 +28763,12 @@
           "local": "Avenida Jacuí. Vila Ecológica",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 48.0,
-          "num_domi": 12.0,
-          "num_edif": 12.0,
+          "num_pess": 48,
+          "num_domi": 12,
+          "num_edif": 12,
           "data_setor": 1711411200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -28859,12 +28859,12 @@
           "local": "Comunidade Gaúcha ( Buraco Quente)",
           "tipolo_g1": "Deslizamento",
           "tipolo_e1": null,
-          "num_pess": 80.0,
-          "num_domi": 20.0,
-          "num_edif": 20.0,
+          "num_pess": 80,
+          "num_domi": 20,
+          "num_edif": 20,
           "data_setor": 1713398400000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
@@ -28935,12 +28935,12 @@
           "local": "Rua Rádio e TV Gaúcha. Comunidade Gaúcha (Buraco Quente)",
           "tipolo_g1": "Enxurrada",
           "tipolo_e1": null,
-          "num_pess": 16.0,
-          "num_domi": 4.0,
-          "num_edif": 4.0,
+          "num_pess": 16,
+          "num_domi": 4,
+          "num_edif": 4,
           "data_setor": 1711411200000,
-          "munic": "PORTO ALEGRE",
-          "uf": "RS"
+          "uf": "RS",
+          "munic": "PORTO ALEGRE (RS)"
         },
         "geometry": {
           "rings": [
