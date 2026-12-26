@@ -15,7 +15,7 @@ import json
 import sys
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import date, datetime, time, timezone
 from pathlib import Path
 
 SCHEMA_VERSION = 1
@@ -23,8 +23,8 @@ MAX_DROP_RATIO = 0.20
 SOURCE = "SGB — Serviço Geológico do Brasil (geoportal.sgb.gov.br)"
 OFFICIAL_ENDPOINT = "https://geoportal.sgb.gov.br/server/rest/services/gestaoterritorial/risco/FeatureServer/0/query"
 OFFICIAL_PARAMS = {
-    "where": "cd_geocmu='4314902'",
-    "outFields": "grau_risco,local,tipolo_g1,tipolo_e1,num_pess,num_domi,num_edif,data_setor,munic,uf",
+    "where": "municipio='PORTO ALEGRE (RS)' AND uf='RS'",
+    "outFields": "grau_risco,local,tipolo_g1,tipolo_e1,num_pess,num_domi,num_edif,data_setor,municipio,uf",
     "returnGeometry": "true",
     "outSR": "4326",
     "f": "json",
@@ -38,6 +38,9 @@ def validate(arcgis, previous_count, force):
 
     `force` skips only the drop guard; empty, truncated, or polygon-less data is never accepted.
     """
+    error = arcgis.get("error") if isinstance(arcgis, dict) else None
+    if isinstance(error, dict):
+        raise ValueError(f"ArcGIS error {error.get('code')}: {error.get('message')}; {error.get('details', [])}")
     features = arcgis.get("features") if isinstance(arcgis, dict) else None
     if not isinstance(features, list):
         raise ValueError("response has no 'features' list")
@@ -57,6 +60,26 @@ def validate(arcgis, previous_count, force):
             f"feature count dropped from {previous_count} to {len(features)} (> {int(MAX_DROP_RATIO * 100)}%); "
             "rerun with --force if the drop is legitimate"
         )
+
+
+def normalize_official(arcgis):
+    """Keep schemaVersion 1 readable by already installed apps."""
+    for feature in arcgis["features"]:
+        attributes = feature["attributes"]
+        if "municipio" in attributes:
+            attributes["munic"] = attributes.pop("municipio")
+        sector_date = attributes.get("data_setor")
+        if isinstance(sector_date, str):
+            parsed = date.fromisoformat(sector_date)
+            attributes["data_setor"] = int(datetime.combine(parsed, time.min, tzinfo=timezone.utc).timestamp() * 1000)
+        elif sector_date is not None and (isinstance(sector_date, bool) or not isinstance(sector_date, (int, float))):
+            raise ValueError("invalid data_setor")
+    for field in arcgis.get("fields", []):
+        if field.get("name") == "municipio":
+            field["name"] = field["alias"] = "munic"
+        elif field.get("name") == "data_setor":
+            field["type"] = "esriFieldTypeDate"
+    return arcgis
 
 
 def canonical_sha256(arcgis):
@@ -119,6 +142,8 @@ def main(argv=None):
 
         previous = read_envelope(args.previous) if args.previous else None
         validate(arcgis, previous.get("featureCount") if previous else None, args.force)
+        if args.source == "official":
+            arcgis = normalize_official(arcgis)
     except Exception as error:  # network, HTTP, JSON, or validation
         print(f"error: {error}", file=sys.stderr)
         return 1

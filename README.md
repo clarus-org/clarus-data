@@ -11,7 +11,7 @@ Porto Alegre, usada pelo app Clarus **somente quando a fonte oficial está indis
 
 | Caminho | Conteúdo |
 |---|---|
-| [`sgb/porto-alegre/risk-sectors.json`](https://clarus-org.github.io/clarus-data/sgb/porto-alegre/risk-sectors.json) | Envelope versionado (`schemaVersion: 1`) com a resposta original do FeatureServer do SGB em `arcgis`, a data do download (`fetchedAt`), a contagem de setores e um `sha256` informativo |
+| [`sgb/porto-alegre/risk-sectors.json`](https://clarus-org.github.io/clarus-data/sgb/porto-alegre/risk-sectors.json) | Envelope versionado (`schemaVersion: 1`) com dados do FeatureServer do SGB em `arcgis`, a data do download (`fetchedAt`), a contagem de setores e um `sha256` informativo. Os campos de município e data são adaptados ao formato compatível com versões anteriores do app. |
 | [`meta/status.json`](https://clarus-org.github.io/clarus-data/meta/status.json) | Última verificação (`lastCheckedAt`) e se os dados mudaram nela |
 
 ## Como a cópia é atualizada
