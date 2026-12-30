@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "SGB — Serviço Geológico do Brasil (geoportal.sgb.gov.br)",
   "query": "https://geoportal.sgb.gov.br/server/rest/services/gestaoterritorial/risco/FeatureServer/0/query?where=municipio%3D%27PORTO+ALEGRE+%28RS%29%27+AND+uf%3D%27RS%27&outFields=grau_risco%2Clocal%2Ctipolo_g1%2Ctipolo_e1%2Cnum_pess%2Cnum_domi%2Cnum_edif%2Cdata_setor%2Cmunicipio%2Cuf&returnGeometry=true&outSR=4326&f=json",
-  "fetchedAt": "2026-12-29T17:01:55Z",
+  "fetchedAt": "2026-12-30T19:43:01Z",
   "featureCount": 145,
   "sha256": "5814960085c9765e018dc467f97ae6caf5e0c12ac6e1b5986147e183762b9c3a",
   "arcgis": {
